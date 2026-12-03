@@ -89,7 +89,9 @@ own structures rather than copied from 1-30-0:
    - `enableOnlineMultiplayer()` sets `net.loggedIn = true` and stubs the legacy
      3-second `updateCharacter` check-in, so presence/chat/PVP stay enabled.
 
-## Note
+## Notes
 Version-separated worlds/saves require threading a `version` field through the
 socket handshake and Firestore paths; not yet implemented. Apply per-version by
 namespacing `saves/{version}_{uid}` and filtering worlds by version on the relay.
+### Warning
+1-39 might not load for some students!
